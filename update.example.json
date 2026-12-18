@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "versionCode": 20,
+  "versionName": "0.9.1",
+  "minVersionCode": 20,
+  "apkUrl": "https://github.com/ikespil/sport-ptk-releases/releases/download/v0.9.1/SportPotok-0.9.1.apk",
+  "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "size": 57000000,
+  "publishedAt": "2026-12-19T10:00:00Z",
+  "notes": "Описание изменений."
+}
